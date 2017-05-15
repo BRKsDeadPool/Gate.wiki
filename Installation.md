@@ -24,4 +24,4 @@ php artisan vendor:publish
 php artisan migrate
 ```
 
-You are done, on the next episode i will demonstrate how to create roles for our blog app.
+You are done, on the next part of the episode i will demonstrate how to create roles for our blog app.
