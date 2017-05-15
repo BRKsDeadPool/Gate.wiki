@@ -19,7 +19,7 @@ Role::create('writer','The employer');
 
 Done! That is it! Simple, isn't ?
 
-Now we need to give this roles to some user, otherwise it would be useless to create roles '-' 
+Now we need to assign this roles to some user, otherwise it would be useless to create roles '-' 
 
 To do that we just need to type on the tinker console:
 
