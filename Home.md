@@ -24,4 +24,4 @@ So we already know witch roles has to be created, now, what permissions they act
   - Edit posts (while unpublished)
 
 
-On the next part of the tutorial, i will show you how to create roles, and assign them to a user.
+On the next part of the tutorial, i will show you how to install the package and use it.
