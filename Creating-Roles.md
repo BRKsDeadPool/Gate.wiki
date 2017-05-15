@@ -6,8 +6,9 @@ Let's create the roles manually using Laravel's Tinker, but you can use any logi
 
 The method for this:
 
+```php
 Route::create('someName','someDescription');
-
+```
 Type on the console
 ```php
 php artisan tinker
