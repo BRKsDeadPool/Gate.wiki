@@ -11,8 +11,6 @@ Inside **config/app.php** add the following:
 BRKsDeadPool\Gate\GateServiceProvider::class,
 ```
 
-*Optional*
-
 Add the Facade Alias
 
 ```php
