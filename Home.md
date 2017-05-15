@@ -13,7 +13,7 @@ So we already know witch roles has to be created, now, what permissions they act
 
 - Admin
   - Create posts
-  - Edit posts (any time)
+  - Edit posts
   - Delete posts
   - Publish posts
 - Editor
