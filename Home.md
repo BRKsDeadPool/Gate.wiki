@@ -21,7 +21,6 @@ So we already know witch roles has to be created, now, what permissions they act
   - Publish posts
 - Writer
   - Create posts
-  - Edit posts (while unpublished)
 
 
 On the next part of the tutorial, i will show you how to install the package and use it.
