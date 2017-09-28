@@ -2,7 +2,7 @@ So let's install the package.
 
 On the package **root** type on the console
 ```
-composer require brksdeadpool/gate-manager
+composer require brksdeadpool/gate
 ```
 
 Inside **config/app.php** add the following:
